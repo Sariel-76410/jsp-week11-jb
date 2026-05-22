@@ -14,8 +14,8 @@
     <title>Title</title>
 </head>
 <body>
-书名：<jsp:getProperty name="book2" property="title"/><br>
 作者：<%=book2.getAuthor()%><br>
+书名：<jsp:getProperty name="book2" property="title"/><br>
 isbn:<jsp:getProperty name="book2" property="isbn"/>
 </body>
 </html>
